@@ -34,6 +34,7 @@ MODULES = [
     'commands.clans.main',
     'commands.games.main',
     'commands.games.miracles',
+    'commands.games.clicker',
     'commands.basic.bank.main',
     'commands.entertaining.case.main',
     'commands.entertaining.earnings.garden.potions',
